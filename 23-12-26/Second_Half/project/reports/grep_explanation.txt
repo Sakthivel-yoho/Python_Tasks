@@ -1,0 +1,6 @@
+Command: grep -i "chennai" employees.csv
+
+The grep command searches for matching text.
+The -i option ignores uppercase and lowercase differences.
+It returned three employee records containing Chennai,
+chennai and CHENNAI.
