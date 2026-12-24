@@ -1,0 +1,5 @@
+Column,Lower Bound,Upper Bound,Outlier Count,Decision
+Age,10.5,62.5,0,Retained
+MonthlyIncome,-5291.0,16581.0,114,Retained
+TotalWorkingYears,-7.5,28.5,63,Retained
+YearsAtCompany,-6.0,18.0,104,Retained
